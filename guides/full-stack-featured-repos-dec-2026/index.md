@@ -10,6 +10,7 @@ difficulty: intermediate
 date: 2026-12-07
 standards_cited: ["OWASP Top 10 for LLM Applications", "OWASP Top 10 for Agentic Applications 2026", "MCP Security Best Practices", "OpenSSF Scorecard / SLSA", "NIST SSDF SP 800-218", "npm provenance / GitHub artifact attestations", "NIST AI Risk Management Framework", "WCAG 2.2", "OWASP Mass Assignment Cheat Sheet", "OWASP Secrets Management Cheat Sheet", "Twelve-Factor App (config)", "Linux kernel module signing and tainted kernels", "glTF 2.0 specification", "SPDX license list", "EU AI Act Article 50", "IETF Idempotency-Key header (draft)", "CWE-78 OS command injection"]
 duration: "1h 20m (5 videos)"
+page_url: "https://cursor.com/canvas/store-6dc5dbe7-5708-4a11-8439-0bfe0e9a7646/3202d414-87ec-41ec-9029-4bdc56e74f52"
 pdf: guide.pdf
 ---
 
