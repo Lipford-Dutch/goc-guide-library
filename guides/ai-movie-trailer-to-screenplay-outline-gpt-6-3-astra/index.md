@@ -5,7 +5,7 @@ source_type: youtube
 author: "SimpliGen"
 channel: "SimpliGen"
 topics: ["screenwriting", "story-outlines", "ai-video", "previsualization", "local-ai"]
-tags: ["screenplay", "beat-sheet", "save-the-cat", "logline", "scene-cards", "simpligen", "gpt-6.3-astra", "minimax-h3", "codex", "ai-video", "video"]
+tags: ["screenplay", "treatment", "beat-sheet", "save-the-cat", "logline", "scene-cards", "simpligen", "gpt-6.3-astra", "minimax-h3", "codex", "ai-video", "video"]
 difficulty: intermediate
 date: 2026-12-15
 standards_cited: ["Save the Cat 15-beat sheet (Blake Snyder)", "Three-act structure", "Sequence approach (Paul Joseph Gulino, eight sequences)", "Logline elements: who, wants what, opposed by, risks what (Raindance)", "Screenplay scene headings: INT./EXT., location, time (Script Magazine, Dave Trottier)", "MiniMax H3 Community License Agreement (territory clause)", "U.S. Copyright Office, Copyright and AI Part 2 (2025)", "WGA MBA AI provisions (2023, expanded 2026)", "YouTube altered or synthetic content disclosure", "FTC Endorsement Guides, 16 CFR 255.5"]
@@ -312,25 +312,42 @@ flowchart TD
 
 - Under the WGA agreements, generative AI is not a writer, and a company cannot require a writer to use AI; if you write under a WGA agreement, follow its AI terms.
 
-## Screenplay hook: mapping the video to outline structure
+## Screenplay hook: mapping the video to a Treatment / Story Blueprint
 
-The video is not about writing. The connection is a workflow: its steps line up with the stages a screenwriter already uses, and its output can previsualize beats.
+The video is not about writing. The connection is a workflow: its steps line up with the stages a screenwriter already uses, and its output can previsualize scenes before outlining. This guide keys that workflow to a **Treatment / Story Blueprint**, the numbered-section format used to turn a raw idea into an industry-readable blueprint: positioning, logline and pitch or promise, tone, theme, world rules, characters, narrative frame, the story in three acts, set pieces and images, open questions, and next steps. The next-steps workflow runs in this order: lock the story spine, **write three test scenes** before page one, build the beat sheet and scene outline, draft, then do separate passes.
 
-| Video technique | Timestamp | Outline stage | Structure element it serves |
+| Video technique | Timestamp | Treatment / Story Blueprint section | Next-steps stage it supports |
 | --- | --- | --- | --- |
-| Brief with "pitch first" | [3:38](https://youtu.be/35QzlLzjhhY?t=218) | Premise and logline | Logline: who, wants, opposition, stakes |
-| Logline returned for approval | [3:50](https://youtu.be/35QzlLzjhhY?t=230) | Logline check | Sets up the Catalyst and central question |
-| Casting the leads | [4:03](https://youtu.be/35QzlLzjhhY?t=243) | Character sketches | Protagonist, and the B Story character |
-| Portraits as references | [4:20](https://youtu.be/35QzlLzjhhY?t=260) | Character continuity | Opening Image and Final Image comparison |
-| Nine shots on the timeline | [4:26](https://youtu.be/35QzlLzjhhY?t=266) | Scene cards | Beats and sequences in order |
-| Shot description and sound per card | [4:29](https://youtu.be/35QzlLzjhhY?t=269) | Scene card detail | Scene heading, action, sound |
-| Approval cards | [4:15](https://youtu.be/35QzlLzjhhY?t=255) | Writer's checkpoints | Gate between outline stages |
-| Watching raw shots in order | [5:09](https://youtu.be/35QzlLzjhhY?t=309) | Read-through of the outline | Act flow and pacing |
-| Retake note | [5:52](https://youtu.be/35QzlLzjhhY?t=352) | Revision notes | Fix the beat or the scene |
-| Story cards over the turns | [6:21](https://youtu.be/35QzlLzjhhY?t=381) | Marking turns | Break into Two, Midpoint, Break into Three |
-| Trailer export | [6:28](https://youtu.be/35QzlLzjhhY?t=388) | Pitch or proof of concept | Save the Cat notes Fun and Games is what trailers show |
+| Brief with "pitch first" | [3:38](https://youtu.be/35QzlLzjhhY?t=218) | 1. Positioning; 2. Logline & Pitch/Promise | Lock the story spine: approve the promise before anything is rendered |
+| Logline returned for approval | [3:50](https://youtu.be/35QzlLzjhhY?t=230) | 2. Logline & Pitch/Promise | Check who, wants, opposition and stakes |
+| Tone carried in the brief | [3:42](https://youtu.be/35QzlLzjhhY?t=222) | 3. Tone, Genre, Comparables | Put tone words in every prompt so shots match the comps |
+| Approval cards | [4:15](https://youtu.be/35QzlLzjhhY?t=255) | 4. Thematic Engine | Writer's checkpoints: does the shot serve the theme or only explain it? |
+| Casting the leads | [4:03](https://youtu.be/35QzlLzjhhY?t=243) | 6. Characters | One portrait per principal; test looks against character function |
+| Portraits as references | [4:20](https://youtu.be/35QzlLzjhhY?t=260) | 6. Characters; 7. Narrative Frame | Keep faces consistent across the frame and the story inside it |
+| Locations and rules in shot descriptions | [4:29](https://youtu.be/35QzlLzjhhY?t=269) | 5. World Rules (and Locations, where the blueprint has them) | Check that each shot obeys the world's rules |
+| Story cards over the turns | [6:21](https://youtu.be/35QzlLzjhhY?t=381) | 7. Narrative Frame | Prototype the opening and closing frame |
+| Nine shots on the timeline | [4:26](https://youtu.be/35QzlLzjhhY?t=266) | 8. Treatment in Three Acts | Lay act turns in order before the scene outline |
+| Watching raw shots in order | [5:09](https://youtu.be/35QzlLzjhhY?t=309) | 8. Treatment in Three Acts | Read-through of act flow and pacing |
+| Shot description, sound and cast per card | [4:29](https://youtu.be/35QzlLzjhhY?t=269) | 9. Set Pieces / Image System | Prototype recurring images and set pieces before outlining |
+| Retake note | [5:52](https://youtu.be/35QzlLzjhhY?t=352) | 9. Set Pieces / Image System; three test scenes | Fix a shot that explains instead of showing |
+| Review log | [5:33](https://youtu.be/35QzlLzjhhY?t=333) | 10. Open Questions | Record which open questions a test scene helps answer |
+| Trailer export | [6:28](https://youtu.be/35QzlLzjhhY?t=388) | 11. Next Steps | A short proof piece; the outline, draft and passes still come after |
 
-**Structure map.** Save the Cat splits a story into three acts: Act 1 (thesis), Act 2 (antithesis) and Act 3 (synthesis), with 15 beats. The sequence approach divides a feature into eight sequences of about ten to fifteen minutes (Gulino). For a trailer or short, use the beats; for a feature outline, group beats into sequences.
+**Three test scenes.** Both blueprints ask for three test scenes written before page one, and both use the same test: if a scene only explains, cut until a person is left, or revise before outlining. The AI previs loop (brief, cast, shot cards, render, human review, retake) is a cheap way to see whether a test scene plays visually before you write it. It does not replace writing the scene.
+
+**Structure map.** Save the Cat splits a story into three acts: Act 1 (thesis), Act 2 (antithesis) and Act 3 (synthesis), with 15 beats. The sequence approach divides a feature into eight sequences of about ten to fifteen minutes (Gulino). Inside section 8, Treatment in Three Acts, label each act's movements with these beats so the turns are easy to find.
+
+```mermaid
+flowchart LR
+  s1["Lock story spine<br/>Positioning, Logline, Theme, Characters"] --> s2["Three test scenes<br/>Write, then previs and review"]
+  s2 --> g{"Scenes sustain tension<br/>without explanation?"}
+  g -->|"No: revise"| s2
+  g -->|"Yes"| s3["Beat sheet + scene outline<br/>Treatment in Three Acts"]
+  s3 --> s4["First draft<br/>industry format"]
+  s4 --> s5["Separate passes<br/>then synopsis and feedback"]
+```
+
+**Beat reference**
 
 ```mermaid
 flowchart LR
@@ -347,30 +364,26 @@ flowchart LR
   b12 --> b13
 ```
 
-## Reusable fill-in outline template
+## Reusable fill-in template: Treatment / Story Blueprint
 
-Copy this table into your outline document. Fill the outline columns yourself; use the video-technique column to decide what to previs and review.
+Copy this table into your blueprint or outline document. Fill the "Your notes" column yourself. Use the video-technique column to decide what to previs, and the next-steps column to see when.
 
-| Beat (Save the Cat) | Act / approx. position | Sequence | Outline: what happens (fill in) | Scene card: heading, action, sound (fill in) | Video technique to use | Previs shot? | Review note |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Logline | Before Act 1 | — | | — | Brief with "pitch first"; approve the logline | No | |
-| Opening Image | Act 1, 0-1% | 1 | | | Cast portraits; render the opening shot | Optional | |
-| Theme Stated | Act 1, ~5% | 1 | | | Scene card with a line of dialogue | Optional | |
-| Setup | Act 1, 1-10% | 1 | | | Scene cards on the timeline | Optional | |
-| Catalyst | Act 1, ~10% | 1-2 | | | Scene card; check the turn is visible | Yes | |
-| Debate | Act 1, 10-20% | 2 | | | Watch raw shots for pacing | Optional | |
-| Break into Two | Act 1 to 2, ~20% | 2 | | | Story card over the turn | Yes | |
-| B Story | Act 2, ~22% | 3 | | | Cast the B Story character | Optional | |
-| Fun and Games | Act 2, 20-50% | 3-4 | | | Render the "promise of the premise" shots | Yes (trailer) | |
-| Midpoint | Act 2, ~50% | 4 | | | Story card over the turn | Yes | |
-| Bad Guys Close In | Act 2, 50-75% | 5-6 | | | Review continuity across shots | Optional | |
-| All Is Lost | Act 2, ~75% | 6 | | | Retake notes if the low point reads weakly | Yes | |
-| Dark Night of the Soul | Act 2, 75-80% | 6 | | | Scene card with sound and silence | Optional | |
-| Break into Three | Act 3, ~80% | 7 | | | Story card over the turn | Yes | |
-| Finale | Act 3, 80-99% | 7-8 | | | Render key shots; compare takes | Yes | |
-| Final Image | Act 3, 99-100% | 8 | | | Compare with the Opening Image portrait and shot | Yes | |
+| Blueprint section | What it holds | Your notes (fill in) | Video technique to use | Next-steps stage | Previs? | Review note |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. Positioning | How the title and premise set up audience expectations, and the turn | | Brief the agent with the costume and the turn | Lock the story spine | Optional | |
+| 2. Logline & Pitch/Promise | Logline; one-breath pitch or promise | | "Pitch first, build nothing until I say go" | Lock the story spine | No | |
+| 3. Tone, Genre, Comparables | Genre, tone, comparable films | | Put tone words in every prompt | Lock the story spine | Optional | |
+| 4. Thematic Engine | Central question and secondary theme | | Approve only shots that serve the theme | Lock the story spine | No | |
+| 5. World Rules | Numbered rules of the story world | | Check each shot against the rules | Lock the story spine | Optional | |
+| 6. Characters | Principals, wants, needs, flaws, arcs | | Cast portraits; one per principal | Lock the story spine | Yes | |
+| 7. Narrative Frame | Opening and closing frame, if any | | Story cards and frame shots | Lock the story spine | Optional | |
+| 8. Treatment in Three Acts | Act I, Act II-A, Act II-B, Act III, present tense | | Shot cards on the timeline in act order | Beat sheet and scene outline | Yes | |
+| 9. Set Pieces / Image System | Recurring images and set pieces to protect | | Prototype each image as a short shot | Before and during the three test scenes | Yes | |
+| Three test scenes | Three scenes written before page one | | Brief, render, review, retake each scene | Three test scenes | Yes | |
+| 10. Open Questions | Undecided story choices and recommendations | | Note which questions a previs helps test | Lock the story spine; revisit in passes | No | |
+| 11. Next Steps | Scene outline, draft, separate passes | | Keep previs as reference, not as script | Scene outline, then draft, then passes | No | |
 
-Beat positions are the approximate percentages Save the Cat publishes; treat them as guides.
+**Beat checklist inside section 8 (optional).** Opening Image, Theme Stated, Setup, Catalyst, Debate, Break into Two, B Story, Fun and Games, Midpoint, Bad Guys Close In, All Is Lost, Dark Night of the Soul, Break into Three, Finale, Final Image. Beat positions are the approximate percentages Save the Cat publishes; treat them as guides.
 
 ## Worked example (invented story, for illustration only)
 
@@ -402,6 +415,24 @@ Beat positions are the approximate percentages Save the Cat publishes; treat the
 | Final Image | EXT. FERRY DECK - DAWN. June on the deck, the engine log closed. | Compare with the Opening Image |
 
 This example is invented for the guide; it is not from the video.
+
+**Example mapped to the Treatment / Story Blueprint (invented).**
+
+| Blueprint section | Ferry-engineer example | Previs use |
+| --- | --- | --- |
+| 1. Positioning | Sells itself as a quiet night-shift mystery; turns into a story about trust | One ordinary deck shot that later feels watched |
+| 2. Logline & Pitch/Promise | See the example logline above | Approve before rendering |
+| 3. Tone, Genre, Comparables | Procedural mystery, quiet dread | Tone words: cold deck lights, low engine hum |
+| 4. Thematic Engine | Trust versus suspicion | Keep shots on June's choices, not explanations |
+| 5. World Rules | Night crossings only; the office is locked after the last run | Check shots obey these rules |
+| 6. Characters | June, the harbour master, her brother | Cast three portraits |
+| 7. Narrative Frame | Opens and closes on the ferry deck | Compare opening and closing shots |
+| 8. Treatment in Three Acts | Acts follow the beat table above | Lay act turns on the timeline |
+| 9. Set Pieces / Image System | The crossed-out list; the engine log; the typewriter | Prototype each image |
+| Three test scenes | The list found; the harbour master refusing; the locker | Write, then previs and review each |
+| 10. Open Questions | Who crossed out the name | Note what a test scene reveals |
+| 11. Next Steps | Scene outline, draft, passes | Use previs as reference only |
+
 
 ## Beyond the video: best-practice additions
 
@@ -486,6 +517,8 @@ This example is invented for the guide; it is not from the video.
 - [ ] I logged tool, model and prompts for each shot.
 - [ ] I will disclose realistic AI video if I publish it.
 - [ ] I filled in the outline template for my story.
+- [ ] I mapped the video techniques to my Treatment / Story Blueprint sections.
+- [ ] I wrote my three test scenes before building the scene outline.
 
 ## Video chapters
 
